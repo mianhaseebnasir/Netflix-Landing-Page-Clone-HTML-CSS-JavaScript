@@ -10,11 +10,17 @@ This is a **frontend-only clone**, not an official Netflix product.
 ## 📂 Project Structure
 
 📁 netflix-landing-page-clone
+
 ┣ 📄 index.html
+
 ┣ 📄 style.css
+
 ┣ 📄 script.js
+
 ┣ 📁 images
+
 ┣ 📄 favicon.ico
+
 ┗ 📄 README.md
 ---
 
